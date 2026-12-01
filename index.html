@@ -1,1116 +1,363 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Golden Aura | Luxury Jewellery</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<title>Golden Aura | Jewellery</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --gold: #c9a45c;
-  --dark: #17130f;
-  --cream: #f8f4ed;
-  --text: #28231d;
-  --muted: #8b8174;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html { scroll-behavior: smooth; }
-
-body {
-  font-family: 'Poppins', sans-serif;
-  background: var(--cream);
-  color: var(--text);
-}
-
-button, input, select { font: inherit; }
-
-button { cursor: pointer; }
-
-a { text-decoration: none; color: inherit; }
-
-.topbar {
-  background: var(--dark);
-  color: var(--gold);
-  text-align: center;
-  padding: 9px;
-  font-size: 11px;
-  letter-spacing: 2px;
-}
-
-header {
-  height: 82px;
-  padding: 0 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: #fffdf9;
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  border-bottom: 1px solid #eee4d5;
-}
-
-.logo {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 34px;
-  font-weight: 700;
-  color: #8b682d;
-  letter-spacing: 2px;
-}
-
-.logo span { color: var(--dark); }
-
-nav {
-  display: flex;
-  gap: 30px;
-  align-items: center;
-}
-
-nav a {
-  font-size: 12px;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-}
-
-nav a:hover { color: #a47a35; }
-
-.header-btn {
-  background: var(--dark);
-  color: var(--gold);
-  border: 1px solid var(--gold);
-  padding: 11px 19px;
-  font-size: 11px;
-  letter-spacing: 1px;
-}
-
-.menu-btn {
-  display: none;
-  border: none;
-  background: transparent;
-  font-size: 26px;
-}
-
-.hero {
-  min-height: 570px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  background: #1c1711;
-  color: white;
-}
-
-.hero-content {
-  padding: 100px 12% 80px 14%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.eyebrow {
-  color: var(--gold);
-  font-size: 11px;
-  letter-spacing: 4px;
-  margin-bottom: 22px;
-}
-
-.hero h1 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(48px, 6vw, 78px);
-  line-height: .98;
-  font-weight: 500;
-  margin-bottom: 25px;
-}
-
-.hero h1 span { color: var(--gold); }
-
-.hero p {
-  color: #c8beb0;
-  font-size: 13px;
-  line-height: 2;
-  max-width: 430px;
-  margin-bottom: 32px;
-}
-
-.gold-btn {
-  display: inline-block;
-  width: fit-content;
-  background: var(--gold);
-  color: #1c1711;
-  padding: 15px 29px;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 1.5px;
-  border: none;
-  transition: .3s;
-}
-
-.gold-btn:hover {
-  background: white;
-  transform: translateY(-3px);
-}
-
-.hero-image {
-  min-height: 570px;
-  background:
-    linear-gradient(90deg, rgba(28,23,17,.2), transparent),
-    url('https://cashforgold.lk/assets/gold-21k-D3kGheQi.webp');
-  background-size: cover;
-  background-position: center;
-}
-
-.features {
-  padding: 28px 7%;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  background: #fffdf9;
-  border-bottom: 1px solid #eee6da;
-}
-
-.feature {
-  text-align: center;
-  padding: 10px;
-  border-right: 1px solid #e9dfd1;
-}
-
-.feature:last-child { border: none; }
-
-.feature strong {
-  display: block;
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 21px;
-  color: #8b682d;
-}
-
-.feature small {
-  color: var(--muted);
-  font-size: 10px;
-  letter-spacing: 1px;
-}
-
-.section {
-  padding: 85px 7%;
-}
-
-.section-heading {
-  text-align: center;
-  margin-bottom: 42px;
-}
-
-.section-heading small {
-  color: #a47a35;
-  font-size: 10px;
-  letter-spacing: 4px;
-}
-
-.section-heading h2 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 47px;
-  font-weight: 500;
-  margin-top: 8px;
-}
-
-.section-heading p {
-  color: var(--muted);
-  font-size: 12px;
-  margin-top: 8px;
-}
-
-.categories {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
-}
-
-.category-card {
-  height: 220px;
-  position: relative;
-  overflow: hidden;
-  background: #ded3c0;
-  cursor: pointer;
-}
-
-.category-card img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: .6s;
-}
-
-.category-card:hover img { transform: scale(1.08); }
-
-.category-card div {
-  position: absolute;
-  inset: auto 0 0;
-  padding: 30px 15px 18px;
-  text-align: center;
-  color: white;
-  background: linear-gradient(transparent, rgba(0,0,0,.8));
-}
-
-.category-card h3 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 27px;
-  font-weight: 500;
-}
-
-.products-section { background: #fffdf9; }
-
-.shop-tools {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
-  margin-bottom: 30px;
-  flex-wrap: wrap;
-}
-
-.filters {
-  display: flex;
-  gap: 9px;
-  flex-wrap: wrap;
-}
-
-.filter-btn {
-  padding: 10px 17px;
-  border: 1px solid #ded3c2;
-  background: transparent;
-  color: #63584a;
-  font-size: 11px;
-  transition: .2s;
-}
-
-.filter-btn.active,
-.filter-btn:hover {
-  background: var(--dark);
-  color: var(--gold);
-  border-color: var(--dark);
-}
-
-.search-box {
-  padding: 11px 15px;
-  border: 1px solid #ded3c2;
-  background: white;
-  outline: none;
-  width: 220px;
-  font-size: 12px;
-}
-
-.product-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 22px;
-}
-
-.product-card {
-  background: #fff;
-  border: 1px solid #eee8df;
-  transition: .3s;
-  position: relative;
-}
-
-.product-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 15px 35px #49351a12;
-}
-
-.product-image {
-  height: 245px;
-  overflow: hidden;
-  background: #f0e9df;
-  position: relative;
-}
-
-.product-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: .5s;
-}
-
-.product-card:hover .product-image img {
-  transform: scale(1.06);
-}
-
-.product-info { padding: 18px; }
-
-.product-category {
-  color: #a47a35;
-  font-size: 9px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-
-.product-info h3 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 24px;
-  margin: 6px 0;
-  font-weight: 600;
-}
-
-.product-price {
-  font-size: 15px;
-  font-weight: 600;
-  color: #8b682d;
-  margin-bottom: 14px;
-}
-
-.order-btn {
-  width: 100%;
-  padding: 12px;
-  border: 1px solid var(--dark);
-  background: var(--dark);
-  color: var(--gold);
-  font-size: 10px;
-  letter-spacing: 1px;
-  transition: .3s;
-}
-
-.order-btn:hover {
-  background: var(--gold);
-  color: var(--dark);
-  border-color: var(--gold);
-}
-
-.no-products {
-  grid-column: 1/-1;
-  text-align: center;
-  padding: 40px;
-  color: var(--muted);
-}
-
-.about {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  background: #eee5d8;
-}
-
-.about-image {
-  min-height: 430px;
-  background: url('https://www.rnarayanjewellers.com/cdn/shop/files/buy-22kt-hallmark-gold-earrings-online-india-r-narayan-jewellers_06034f5e-9d79-45d8-b240-2f3a3a4790c0.jpg?v=1683943950&width=2048') center/cover;
-}
-
-.about-content {
-  padding: 70px 12%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.about-content small {
-  color: #98702e;
-  letter-spacing: 3px;
-  font-size: 10px;
-}
-
-.about-content h2 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 48px;
-  line-height: 1;
-  font-weight: 500;
-  margin: 18px 0;
-}
-
-.about-content p {
-  font-size: 12px;
-  line-height: 2.1;
-  color: #71685c;
-  margin-bottom: 22px;
-}
-
-.contact {
-  text-align: center;
-  background: #1c1711;
-  color: white;
-  padding: 80px 20px;
-}
-
-.contact small {
-  color: var(--gold);
-  letter-spacing: 4px;
-  font-size: 10px;
-}
-
-.contact h2 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 48px;
-  font-weight: 500;
-  margin: 12px 0;
-}
-
-.contact p {
-  color: #c8beb0;
-  font-size: 12px;
-  margin-bottom: 25px;
-}
-
-footer {
-  background: #100d0a;
-  color: #a99d8c;
-  text-align: center;
-  padding: 25px 15px;
-  font-size: 10px;
-  letter-spacing: 1px;
-}
-
-footer span { color: var(--gold); }
-
-.admin-open {
-  position: fixed;
-  right: 18px;
-  bottom: 18px;
-  width: 45px;
-  height: 45px;
-  border-radius: 50%;
-  background: var(--gold);
-  color: #1c1711;
-  border: none;
-  font-size: 18px;
-  z-index: 30;
-  box-shadow: 0 4px 15px #0003;
-}
-
-.admin-panel {
-  display: none;
-  position: fixed;
-  z-index: 50;
-  inset: 0;
-  background: #0009;
-  align-items: center;
-  justify-content: center;
-  padding: 15px;
-}
-
-.admin-box {
-  background: #fffdf9;
-  width: 100%;
-  max-width: 520px;
-  max-height: 90vh;
-  overflow-y: auto;
-  padding: 28px;
-  position: relative;
-}
-
-.admin-box h2 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 32px;
-  margin-bottom: 18px;
-}
-
-.admin-box input,
-.admin-box select {
-  width: 100%;
-  padding: 12px;
-  margin: 7px 0;
-  border: 1px solid #ded3c2;
-  outline: none;
-  background: white;
-  font-size: 12px;
-}
-
-.admin-box button {
-  padding: 11px 16px;
-  border: none;
-  background: var(--dark);
-  color: var(--gold);
-  margin-top: 10px;
-  font-size: 11px;
-}
-
-.close-admin {
-  position: absolute;
-  right: 15px;
-  top: 12px;
-  background: transparent !important;
-  color: #333 !important;
-  font-size: 22px !important;
-}
-
-.admin-product {
-  display: flex;
-  justify-content: space-between;
-  gap: 10px;
-  border-bottom: 1px solid #eee;
-  padding: 12px 0;
-  font-size: 12px;
-  align-items: center;
-}
-
-.admin-product button {
-  margin: 0 0 0 5px;
-  padding: 7px 10px;
-}
-
-.admin-note {
-  font-size: 10px;
-  color: #857968;
-  line-height: 1.8;
-  margin-top: 12px;
-}
-
-@media(max-width: 900px) {
-  .product-grid { grid-template-columns: repeat(2, 1fr); }
-  .categories { grid-template-columns: repeat(2, 1fr); }
-  .hero-content { padding: 70px 8%; }
-  nav { gap: 15px; }
-}
-
-@media(max-width: 650px) {
-  header { height: 70px; padding: 0 5%; }
-  .logo { font-size: 27px; }
-  .menu-btn { display: block; }
-  nav {
-    display: none;
-    position: absolute;
-    top: 70px;
-    left: 0;
-    width: 100%;
-    background: #fffdf9;
-    flex-direction: column;
-    padding: 22px;
-    border-top: 1px solid #eee;
-  }
-  nav.show { display: flex; }
-  .header-btn { display: none; }
-  .hero { grid-template-columns: 1fr; }
-  .hero-content { padding: 70px 8%; }
-  .hero-image { min-height: 320px; }
-  .features { padding: 20px 3%; }
-  .feature strong { font-size: 17px; }
-  .feature small { font-size: 8px; }
-  .section { padding: 60px 5%; }
-  .section-heading h2 { font-size: 39px; }
-  .categories { gap: 10px; }
-  .category-card { height: 165px; }
-  .product-grid { gap: 12px; }
-  .product-image { height: 175px; }
-  .product-info { padding: 12px; }
-  .product-info h3 { font-size: 20px; }
-  .product-price { font-size: 13px; }
-  .shop-tools { align-items: stretch; }
-  .search-box { width: 100%; }
-  .filters { width: 100%; }
-  .filter-btn { padding: 9px 11px; }
-  .about { grid-template-columns: 1fr; }
-  .about-image { min-height: 300px; }
-  .about-content { padding: 55px 8%; }
-  .about-content h2 { font-size: 40px; }
-  .contact h2 { font-size: 39px; }
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;background:#faf7f0;color:#241d15}
+:root{--gold:#c6a15b;--dark:#17130f;--cream:#faf7f0}
+.top{background:#17130f;color:#d9bd83;text-align:center;padding:9px;font-size:10px;letter-spacing:3px}
+header{height:78px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#fffdf9;position:sticky;top:0;z-index:10;border-bottom:1px solid #eee4d4}
+.logo{font:700 32px 'Cormorant Garamond';letter-spacing:2px;color:#a27a37}
+.logo span{color:#17130f}
+nav{display:flex;gap:27px}
+nav a{text-decoration:none;color:#332a20;font-size:11px;text-transform:uppercase;letter-spacing:1px}
+nav a:hover{color:#b38b48}
+.header-btn,.gold-btn{background:var(--gold);color:#17130f;padding:13px 23px;text-decoration:none;border:0;font-size:11px;letter-spacing:1px;font-weight:600;display:inline-block;cursor:pointer}
+.menu{display:none;background:none;border:0;font-size:25px}
+.hero{display:grid;grid-template-columns:1fr 1fr;background:#1c1711;color:white;min-height:560px}
+.hero-text{padding:90px 12%;display:flex;flex-direction:column;justify-content:center}
+.kicker{color:#d5b574;letter-spacing:4px;font-size:10px}
+h1{font:500 clamp(48px,6vw,78px)/.98 'Cormorant Garamond';margin:22px 0}
+h1 span{color:#d5b574}
+.hero p{color:#c9bdac;font-size:12px;line-height:2;margin-bottom:28px;max-width:420px}
+.hero-img{min-height:560px;background:#eee5d8}
+.hero-img img{width:100%;height:100%;object-fit:cover;display:block}
+.features{display:grid;grid-template-columns:repeat(3,1fr);padding:25px 7%;background:white}
+.features div{text-align:center;border-right:1px solid #eee0cc;padding:8px}
+.features div:last-child{border:0}
+.features b{display:block;font:600 22px 'Cormorant Garamond';color:#9d7534}
+.features small{font-size:9px;color:#8a8175;letter-spacing:1px}
+section{padding:75px 7%}
+.heading{text-align:center;margin-bottom:38px}
+.heading small{color:#a27a37;letter-spacing:4px;font-size:10px}
+.heading h2{font:600 46px 'Cormorant Garamond';margin:8px 0}
+.heading p{font-size:12px;color:#8b8175}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cat{height:240px;position:relative;overflow:hidden;background:#eee5d8;cursor:pointer}
+.cat img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.cat:hover img{transform:scale(1.06)}
+.cat h3{position:absolute;bottom:0;left:0;width:100%;text-align:center;padding:24px 10px 16px;background:linear-gradient(transparent,#000b);color:white;font:600 27px 'Cormorant Garamond'}
+.shop{background:#fffdf9}
+.tools{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:28px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{padding:10px 17px;background:transparent;border:1px solid #d9cbb6;font-size:11px;cursor:pointer}
+.filters button.active,.filters button:hover{background:#17130f;color:#d8b56e;border-color:#17130f}
+#search{padding:11px 14px;border:1px solid #d9cbb6;width:220px;outline:none}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:white;border:1px solid #eee8df;transition:.3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 12px 25px #0001}
+.card img{width:100%;height:250px;object-fit:cover;display:block;background:#eee5d8}
+.info{padding:16px}
+.info small{color:#a27a37;letter-spacing:2px;font-size:9px}
+.info h3{font:600 23px 'Cormorant Garamond';margin:5px 0}
+.price{color:#94702f;font-weight:600;font-size:14px;margin-bottom:13px}
+.order{width:100%;padding:12px;background:#17130f;color:#d8b56e;border:0;font-size:10px;letter-spacing:1px;cursor:pointer}
+.order:hover{background:#c6a15b;color:#17130f}
+.about{display:grid;grid-template-columns:1fr 1fr;background:#eee5d8;padding:0}
+.about img{width:100%;height:100%;min-height:400px;object-fit:cover}
+.about-text{padding:65px 12%;display:flex;flex-direction:column;justify-content:center}
+.about-text h2{font:600 48px 'Cormorant Garamond';line-height:1.05;margin:15px 0}
+.about-text p{font-size:12px;color:#74695c;line-height:2;margin-bottom:20px}
+.contact{text-align:center;background:#1c1711;color:white}
+.contact h2{font:600 48px 'Cormorant Garamond';margin:12px}
+.contact p{color:#c8bdad;font-size:12px;margin-bottom:25px}
+footer{text-align:center;background:#100d0a;color:#a99d8c;padding:25px;font-size:10px}
+.admin-btn{position:fixed;right:18px;bottom:18px;border:0;border-radius:50%;width:46px;height:46px;background:#c6a15b;font-size:19px;z-index:15;cursor:pointer}
+.modal{display:none;position:fixed;inset:0;background:#0009;z-index:30;align-items:center;justify-content:center;padding:15px}
+.panel{background:white;width:100%;max-width:500px;max-height:90vh;overflow:auto;padding:25px;position:relative}
+.panel input,.panel select{width:100%;padding:12px;margin:7px 0;border:1px solid #ddd}
+.panel button{padding:10px 14px;margin-top:8px;background:#17130f;color:#d8b56e;border:0;cursor:pointer}
+.close{position:absolute;right:15px;top:10px;font-size:24px;background:none!important;color:#222!important}
+.admin-row{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee;padding:10px 0;font-size:12px;gap:10px}
+.admin-row button{margin-left:4px}
+.note{font-size:10px;color:#888;line-height:1.8;margin-top:12px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.categories{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){
+header{height:68px;padding:0 5%}.logo{font-size:27px}.menu{display:block}
+nav{display:none;position:absolute;top:68px;left:0;width:100%;background:white;padding:22px;flex-direction:column;align-items:center}
+nav.show{display:flex}.header-btn{display:none}
+.hero{grid-template-columns:1fr}.hero-text{padding:65px 8%}.hero-img{min-height:330px}
+.features{padding:15px 3%}.features b{font-size:17px}.features small{font-size:8px}
+section{padding:55px 5%}.heading h2{font-size:38px}
+.cat{height:165px}.grid{gap:12px}.card img{height:175px}
+.info{padding:11px}.info h3{font-size:20px}
+.tools{display:block}.filters{margin-bottom:12px}#search{width:100%}
+.about{grid-template-columns:1fr}.about img{min-height:300px;max-height:350px}
+.about-text{padding:45px 8%}.contact h2{font-size:38px}
 }
 </style>
 </head>
 
 <body>
-
-<div class="topbar">
-  ✦ ELEGANCE THAT LASTS FOREVER ✦
-</div>
+<div class="top">✦ ELEGANCE THAT LASTS FOREVER ✦</div>
 
 <header>
-  <a href="#" class="logo">GOLDEN <span>AURA</span></a>
-
-  <button class="menu-btn" onclick="toggleMenu()">☰</button>
-
-  <nav id="navMenu">
-    <a href="#home" onclick="closeMenu()">Home</a>
-    <a href="#categories" onclick="closeMenu()">Collections</a>
-    <a href="#shop" onclick="closeMenu()">Shop</a>
-    <a href="#about" onclick="closeMenu()">About</a>
-    <a href="#contact" onclick="closeMenu()">Contact</a>
-  </nav>
-
-  <a href="#shop" class="header-btn">EXPLORE COLLECTION</a>
+<a class="logo" href="#">GOLDEN <span>AURA</span></a>
+<button class="menu" onclick="document.querySelector('nav').classList.toggle('show')">☰</button>
+<nav>
+<a href="#home">Home</a><a href="#collections">Collections</a>
+<a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a>
+</nav>
+<a class="header-btn" href="#shop">EXPLORE COLLECTION</a>
 </header>
 
-<section class="hero" id="home">
-  <div class="hero-content">
-    <div class="eyebrow">THE ART OF ELEGANCE</div>
-    <h1>Jewellery That<br>Defines <span>You.</span></h1>
-    <p>
-      Discover timeless beauty with our elegant jewellery collection.
-      Every piece brings a touch of luxury to your special moments.
-    </p>
-    <a href="#shop" class="gold-btn">DISCOVER COLLECTION →</a>
-  </div>
+<div class="hero" id="home">
+<div class="hero-text">
+<div class="kicker">THE ART OF ELEGANCE</div>
+<h1>Jewellery That<br>Defines <span>You.</span></h1>
+<p>Discover timeless beauty with our elegant jewellery collection. Find the perfect piece for your special moments.</p>
+<a href="#shop" class="gold-btn">DISCOVER COLLECTION →</a>
+</div>
+<div class="hero-img">
+<img src="https://images.pexels.com/photos/29502923/pexels-photo-29502923.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Gold jewellery collection">
+</div>
+</div>
 
-  <div class="hero-image"></div>
+<div class="features">
+<div><b>Timeless Designs</b><small>BEAUTY IN EVERY DETAIL</small></div>
+<div><b>Elegant Collection</b><small>MADE FOR YOUR MOMENTS</small></div>
+<div><b>Easy Ordering</b><small>ORDER THROUGH WHATSAPP</small></div>
+</div>
+
+<section id="collections">
+<div class="heading"><small>EXPLORE OUR WORLD</small><h2>Our Collections</h2><p>Find your favourite jewellery collection.</p></div>
+<div class="categories">
+<div class="cat" onclick="choose('Rings')">
+<img src="https://images.pexels.com/photos/12194376/pexels-photo-12194376.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Gold ring">
+<h3>Rings</h3>
+</div>
+<div class="cat" onclick="choose('Earrings')">
+<img src="https://images.pexels.com/photos/29502924/pexels-photo-29502924.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Gold earrings">
+<h3>Earrings</h3>
+</div>
+<div class="cat" onclick="choose('Bangles')">
+<img src="https://images.pexels.com/photos/12579906/pexels-photo-12579906.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Gold bangles">
+<h3>Bangles</h3>
+</div>
+<div class="cat" onclick="choose('Necklaces')">
+<img src="https://images.pexels.com/photos/29502923/pexels-photo-29502923.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Gold necklace">
+<h3>Necklaces</h3>
+</div>
+</div>
 </section>
 
-<section class="features">
-  <div class="feature">
-    <strong>Timeless Designs</strong>
-    <small>BEAUTY IN EVERY DETAIL</small>
-  </div>
-  <div class="feature">
-    <strong>Elegant Collection</strong>
-    <small>MADE FOR YOUR MOMENTS</small>
-  </div>
-  <div class="feature">
-    <strong>Easy Ordering</strong>
-    <small>ORDER THROUGH WHATSAPP</small>
-  </div>
-</section>
-
-<section class="section" id="categories">
-  <div class="section-heading">
-    <small>EXPLORE OUR WORLD</small>
-    <h2>Our Collections</h2>
-    <p>Find the perfect jewellery for every occasion.</p>
-  </div>
-
-  <div class="categories">
-    <div class="category-card" onclick="selectCategory('Rings')">
-      <img src="https://www.fossil.com/on/demandware.static/-/Library-Sites-FossilSharedLibrary/default/dw5759944b/evergreen/jewelry-product-care/1007_Jewelry_Product_Care_Hero1_Mobile.jpg" alt="Jewellery rings">
-      <div><h3>Rings</h3></div>
-    </div>
-
-    <div class="category-card" onclick="selectCategory('Earrings')">
-      <img src="https://www.rnarayanjewellers.com/cdn/shop/files/buy-22kt-hallmark-gold-earrings-online-india-r-narayan-jewellers_06034f5e-9d79-45d8-b240-2f3a3a4790c0.jpg?v=1683943950&width=2048" alt="Gold earrings">
-      <div><h3>Earrings</h3></div>
-    </div>
-
-    <div class="category-card" onclick="selectCategory('Bangles')">
-      <img src="https://cashforgold.lk/assets/gold-21k-D3kGheQi.webp" alt="Gold bangles">
-      <div><h3>Bangles</h3></div>
-    </div>
-
-    <div class="category-card" onclick="selectCategory('Necklaces')">
-      <img src="https://www.myjewellerystory.co.uk/media/wysiwyg/CatBanner2UP_pave20231026.jpg" alt="Gold jewellery">
-      <div><h3>Necklaces</h3></div>
-    </div>
-  </div>
-</section>
-
-<section class="section products-section" id="shop">
-  <div class="section-heading">
-    <small>HANDPICKED FOR YOU</small>
-    <h2>Featured Jewellery</h2>
-    <p>Explore our beautiful jewellery pieces.</p>
-  </div>
-
-  <div class="shop-tools">
-    <div class="filters">
-      <button class="filter-btn active" onclick="filterProducts('All',this)">All</button>
-      <button class="filter-btn" onclick="filterProducts('Rings',this)">Rings</button>
-      <button class="filter-btn" onclick="filterProducts('Earrings',this)">Earrings</button>
-      <button class="filter-btn" onclick="filterProducts('Bangles',this)">Bangles</button>
-      <button class="filter-btn" onclick="filterProducts('Necklaces',this)">Necklaces</button>
-    </div>
-
-    <input class="search-box" id="searchInput" type="search"
-      placeholder="Search jewellery..." oninput="renderProducts()">
-  </div>
-
-  <div class="product-grid" id="productGrid"></div>
+<section class="shop" id="shop">
+<div class="heading"><small>HANDPICKED FOR YOU</small><h2>Featured Jewellery</h2><p>Explore our beautiful jewellery pieces.</p></div>
+<div class="tools">
+<div class="filters">
+<button class="active" onclick="filter('All',this)">All</button>
+<button onclick="filter('Rings',this)">Rings</button>
+<button onclick="filter('Earrings',this)">Earrings</button>
+<button onclick="filter('Bangles',this)">Bangles</button>
+<button onclick="filter('Necklaces',this)">Necklaces</button>
+</div>
+<input id="search" placeholder="Search jewellery..." oninput="render()">
+</div>
+<div class="grid" id="products"></div>
 </section>
 
 <section class="about" id="about">
-  <div class="about-image"></div>
-
-  <div class="about-content">
-    <small>OUR STORY</small>
-    <h2>Beauty Beyond<br>Trends.</h2>
-    <p>
-      At Golden Aura, we believe jewellery is more than an accessory.
-      It is a reflection of your style, confidence and memories.
-      Explore our collection and find a piece that feels special to you.
-    </p>
-    <a href="#shop" class="gold-btn">EXPLORE MORE</a>
-  </div>
+<img src="https://images.pexels.com/photos/29502924/pexels-photo-29502924.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Gold jewellery set">
+<div class="about-text">
+<div class="kicker">OUR STORY</div>
+<h2>Beauty Beyond<br>Trends.</h2>
+<p>At Golden Aura, we believe jewellery is more than an accessory. It is a reflection of your style, confidence and memories. Explore our collection and find a piece that feels special to you.</p>
+<a class="gold-btn" href="#shop">EXPLORE MORE</a>
+</div>
 </section>
 
 <section class="contact" id="contact">
-  <small>LET'S CONNECT</small>
-  <h2>Find Your Golden Moment</h2>
-  <p>Have a question or want to place an order? Contact us directly.</p>
-  <button class="gold-btn" onclick="contactWhatsApp()">CONTACT ON WHATSAPP</button>
+<div class="kicker">LET'S CONNECT</div>
+<h2>Find Your Golden Moment</h2>
+<p>Have a question or want to place an order? Contact us directly.</p>
+<button class="gold-btn" onclick="contactUs()">CONTACT ON WHATSAPP</button>
 </section>
 
-<footer>
-  © 2026 GOLDEN AURA. ALL RIGHTS RESERVED.
-  <br><br>
-  <span>Designed with elegance.</span>
-</footer>
+<footer>© 2026 GOLDEN AURA. ALL RIGHTS RESERVED.<br><br>Designed with elegance.</footer>
 
-<button class="admin-open" onclick="openAdmin()" title="Admin Panel">⚙</button>
+<button class="admin-btn" onclick="openAdmin()">⚙</button>
 
-<div class="admin-panel" id="adminPanel">
-  <div class="admin-box">
-    <button class="close-admin" onclick="closeAdmin()">×</button>
+<div class="modal" id="modal">
+<div class="panel">
+<button class="close" onclick="closeAdmin()">×</button>
+<h2 style="font:600 30px 'Cormorant Garamond';margin-bottom:15px">Admin Dashboard</h2>
 
-    <h2>Admin Dashboard</h2>
+<div id="login">
+<p style="font-size:12px">Enter admin password</p>
+<input type="password" id="password" placeholder="Password">
+<button onclick="login()">LOGIN</button>
+</div>
 
-    <div id="loginArea">
-      <p style="font-size:12px;color:#817565;">Enter admin password to continue.</p>
-      <input type="password" id="adminPassword" placeholder="Admin password">
-      <button onclick="loginAdmin()">LOGIN</button>
-    </div>
-
-    <div id="adminArea" style="display:none;">
-      <h3 style="font-size:17px;margin:15px 0;">Add / Edit Product</h3>
-
-      <input type="hidden" id="editId">
-
-      <input id="pName" placeholder="Product name">
-      <input id="pPrice" type="number" placeholder="Price in ₹">
-
-      <select id="pCategory">
-        <option value="Rings">Rings</option>
-        <option value="Earrings">Earrings</option>
-        <option value="Bangles">Bangles</option>
-        <option value="Necklaces">Necklaces</option>
-      </select>
-
-      <input id="pImage" placeholder="Real jewellery image URL">
-
-      <button onclick="saveProduct()">SAVE PRODUCT</button>
-      <button onclick="clearForm()" style="background:#ddd;color:#222;">CLEAR</button>
-
-      <h3 style="font-size:17px;margin:25px 0 10px;">Manage Products</h3>
-      <div id="adminProductList"></div>
-
-      <p class="admin-note">
-        Note: This demo stores products in this browser using localStorage.
-        It does not sync products between devices or customers.
-      </p>
-
-      <button onclick="logoutAdmin()" style="background:#8b332b;color:white;">LOGOUT</button>
-    </div>
-  </div>
+<div id="dashboard" style="display:none">
+<h3>Add / Edit Product</h3>
+<input type="hidden" id="editId">
+<input id="name" placeholder="Product name">
+<input id="price" type="number" placeholder="Price in ₹">
+<select id="category">
+<option>Rings</option><option>Earrings</option><option>Bangles</option><option>Necklaces</option>
+</select>
+<input id="image" placeholder="Product image URL">
+<button onclick="saveProduct()">SAVE PRODUCT</button>
+<button onclick="clearForm()" style="background:#ddd;color:#222">CLEAR</button>
+<h3 style="margin-top:25px">Manage Products</h3>
+<div id="adminList"></div>
+<p class="note">Demo admin panel uses browser localStorage. It does not sync products between different devices. Use Firebase for a real online shop.</p>
+<button onclick="logout()" style="background:#9c332b;color:white">LOGOUT</button>
+</div>
+</div>
 </div>
 
 <script>
-const WHATSAPP_NUMBER = "919876543210";
-// Replace with your WhatsApp number including country code.
+const WHATSAPP_NUMBER = "919876543210"; // Replace with your WhatsApp number
 
 const defaultProducts = [
-  {
-    id: 1,
-    name: "Classic Gold Bangles",
-    category: "Bangles",
-    price: 12500,
-    image: "https://cashforgold.lk/assets/gold-21k-D3kGheQi.webp"
-  },
-  {
-    id: 2,
-    name: "Elegant Gold Earrings",
-    category: "Earrings",
-    price: 4500,
-    image: "https://www.rnarayanjewellers.com/cdn/shop/files/buy-22kt-hallmark-gold-earrings-online-india-r-narayan-jewellers_06034f5e-9d79-45d8-b240-2f3a3a4790c0.jpg?v=1683943950&width=2048"
-  },
-  {
-    id: 3,
-    name: "Premium Ring Collection",
-    category: "Rings",
-    price: 5500,
-    image: "https://www.fossil.com/on/demandware.static/-/Library-Sites-FossilSharedLibrary/default/dw5759944b/evergreen/jewelry-product-care/1007_Jewelry_Product_Care_Hero1_Mobile.jpg"
-  },
-  {
-    id: 4,
-    name: "Traditional Gold Set",
-    category: "Necklaces",
-    price: 18500,
-    image: "https://www.myjewellerystory.co.uk/media/wysiwyg/CatBanner2UP_pave20231026.jpg"
-  },
-  {
-    id: 5,
-    name: "Golden Hoop Earrings",
-    category: "Earrings",
-    price: 3200,
-    image: "https://www.rnarayanjewellers.com/cdn/shop/files/buy-22kt-hallmark-gold-earrings-online-india-r-narayan-jewellers_06034f5e-9d79-45d8-b240-2f3a3a4790c0.jpg?v=1683943950&width=2048"
-  },
-  {
-    id: 6,
-    name: "Luxury Bangle Design",
-    category: "Bangles",
-    price: 9800,
-    image: "https://www.myjewellerystory.co.uk/media/wysiwyg/CatBanner2UP_pave20231026.jpg"
-  },
-  {
-    id: 7,
-    name: "Elegant Ring",
-    category: "Rings",
-    price: 2800,
-    image: "https://www.fossil.com/on/demandware.static/-/Library-Sites-FossilSharedLibrary/default/dw5759944b/evergreen/jewelry-product-care/1007_Jewelry_Product_Care_Hero1_Mobile.jpg"
-  },
-  {
-    id: 8,
-    name: "Traditional Jewellery",
-    category: "Necklaces",
-    price: 22000,
-    image: "https://cashforgold.lk/assets/gold-21k-D3kGheQi.webp"
-  }
+{id:1,name:"Classic Gold Ring",category:"Rings",price:4500,image:"https://images.pexels.com/photos/12194376/pexels-photo-12194376.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:2,name:"Diamond Gold Ring",category:"Rings",price:6500,image:"https://images.pexels.com/photos/30541178/pexels-photo-30541178.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:3,name:"Traditional Gold Set",category:"Necklaces",price:18500,image:"https://images.pexels.com/photos/29502924/pexels-photo-29502924.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:4,name:"Golden Bangles",category:"Bangles",price:12500,image:"https://images.pexels.com/photos/7992686/pexels-photo-7992686.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:5,name:"Luxury Bangle Set",category:"Bangles",price:9800,image:"https://images.pexels.com/photos/12579906/pexels-photo-12579906.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:6,name:"Elegant Jewellery Set",category:"Earrings",price:5200,image:"https://images.pexels.com/photos/29502923/pexels-photo-29502923.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:7,name:"Gold Earrings Set",category:"Earrings",price:3800,image:"https://images.pexels.com/photos/29502924/pexels-photo-29502924.jpeg?auto=compress&cs=tinysrgb&w=800"},
+{id:8,name:"Premium Gold Collection",category:"Necklaces",price:22000,image:"https://images.pexels.com/photos/29502923/pexels-photo-29502923.jpeg?auto=compress&cs=tinysrgb&w=800"}
 ];
 
-let products = loadProducts();
-let currentCategory = "All";
+let products;
+try {
+ products = JSON.parse(localStorage.getItem("goldAuraProducts")) || defaultProducts;
+} catch(e) {
+ products = defaultProducts;
+}
+let activeCategory = "All";
 
-function loadProducts() {
-  try {
-    const saved = localStorage.getItem("goldenAuraProducts");
-    return saved ? JSON.parse(saved) : defaultProducts;
-  } catch (error) {
-    return defaultProducts;
-  }
+function render(){
+ const term = document.getElementById("search").value.toLowerCase();
+ const filtered = products.filter(p =>
+  (activeCategory==="All" || p.category===activeCategory) &&
+  (p.name.toLowerCase().includes(term) || p.category.toLowerCase().includes(term))
+ );
+ document.getElementById("products").innerHTML = filtered.length ? filtered.map(p=>`
+ <article class="card">
+ <img src="${safe(p.image)}" alt="${safe(p.name)}" loading="lazy"
+ onerror="this.onerror=null;this.src='https://placehold.co/600x600/f3eadb/8b682d?text=Jewellery+Photo';">
+ <div class="info">
+ <small>${safe(p.category)}</small>
+ <h3>${safe(p.name)}</h3>
+ <div class="price">₹${Number(p.price).toLocaleString("en-IN")}</div>
+ <button class="order" onclick="order(${Number(p.id)})">ORDER ON WHATSAPP →</button>
+ </div>
+ </article>`).join("") : "<p>No products found.</p>";
 }
 
-function saveToStorage() {
-  localStorage.setItem("goldenAuraProducts", JSON.stringify(products));
+function safe(value){
+ return String(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[c]));
 }
 
-function renderProducts() {
-  const grid = document.getElementById("productGrid");
-  const search = document.getElementById("searchInput").value.toLowerCase();
-
-  const filtered = products.filter(product => {
-    const categoryMatch =
-      currentCategory === "All" || product.category === currentCategory;
-
-    const searchMatch =
-      product.name.toLowerCase().includes(search) ||
-      product.category.toLowerCase().includes(search);
-
-    return categoryMatch && searchMatch;
-  });
-
-  if (filtered.length === 0) {
-    grid.innerHTML = '<div class="no-products">No jewellery found.</div>';
-    return;
-  }
-
-  grid.innerHTML = filtered.map(product => `
-    <div class="product-card">
-      <div class="product-image">
-        <img
-          src="${escapeHTML(product.image)}"
-          alt="${escapeHTML(product.name)}"
-          loading="lazy"
-          onerror="this.style.display='none';this.parentElement.style.background='#e8ddce';"
-        >
-      </div>
-
-      <div class="product-info">
-        <div class="product-category">${escapeHTML(product.category)}</div>
-        <h3>${escapeHTML(product.name)}</h3>
-        <div class="product-price">₹${Number(product.price).toLocaleString("en-IN")}</div>
-
-        <button class="order-btn" onclick="orderProduct(${Number(product.id)})">
-          ORDER ON WHATSAPP →
-        </button>
-      </div>
-    </div>
-  `).join("");
+function filter(category,btn){
+ activeCategory=category;
+ document.querySelectorAll(".filters button").forEach(b=>b.classList.remove("active"));
+ btn.classList.add("active");
+ render();
 }
 
-function escapeHTML(value) {
-  return String(value).replace(/[&<>"']/g, char => ({
-    "&": "&amp;",
-    "<": "&lt;",
-    ">": "&gt;",
-    '"': "&quot;",
-    "'": "&#039;"
-  })[char]);
+function choose(category){
+ activeCategory=category;
+ document.querySelectorAll(".filters button").forEach(b=>{
+  b.classList.toggle("active",b.textContent===category);
+ });
+ document.getElementById("shop").scrollIntoView({behavior:"smooth"});
+ render();
 }
 
-function filterProducts(category, button) {
-  currentCategory = category;
-
-  document.querySelectorAll(".filter-btn").forEach(btn => {
-    btn.classList.remove("active");
-  });
-
-  button.classList.add("active");
-  renderProducts();
+function openWhatsApp(message){
+ if(WHATSAPP_NUMBER==="919876543210"){
+  alert("Replace the demo WhatsApp number in the code with your own number.");
+  return;
+ }
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank");
 }
 
-function selectCategory(category) {
-  currentCategory = category;
-
-  document.querySelectorAll(".filter-btn").forEach(btn => {
-    btn.classList.toggle(
-      "active",
-      btn.textContent.trim() === category
-    );
-  });
-
-  document.getElementById("shop").scrollIntoView({
-    behavior: "smooth"
-  });
-
-  renderProducts();
+function order(id){
+ const p=products.find(x=>x.id===id);
+ if(p) openWhatsApp(`Hello! I am interested in ${p.name}. Price: ₹${p.price}. Please share details.`);
+}
+function contactUs(){
+ openWhatsApp("Hello Golden Aura! I would like to know about your jewellery collection.");
 }
 
-function orderProduct(id) {
-  const product = products.find(p => p.id === id);
-  if (!product) return;
-
-  const message =
-    `Hello Golden Aura! I am interested in ${product.name}. Price: ₹${product.price}. Please share more details.`;
-
-  openWhatsApp(message);
+// ADMIN
+function openAdmin(){document.getElementById("modal").style.display="flex"}
+function closeAdmin(){document.getElementById("modal").style.display="none"}
+function login(){
+ if(document.getElementById("password").value==="1234"){
+  document.getElementById("login").style.display="none";
+  document.getElementById("dashboard").style.display="block";
+  adminRender();
+ }else alert("Incorrect password");
 }
-
-function contactWhatsApp() {
-  openWhatsApp("Hello Golden Aura! I would like to know more about your jewellery collection.");
+function logout(){
+ document.getElementById("login").style.display="block";
+ document.getElementById("dashboard").style.display="none";
+ document.getElementById("password").value="";
+ clearForm();
 }
-
-function openWhatsApp(message) {
-  if (WHATSAPP_NUMBER === "919876543210") {
-    alert("Please replace the demo WhatsApp number in the code with your number.");
-    return;
-  }
-
-  const url =
-    "https://wa.me/" + WHATSAPP_NUMBER +
-    "?text=" + encodeURIComponent(message);
-
-  window.open(url, "_blank");
+function save(){
+ localStorage.setItem("goldAuraProducts",JSON.stringify(products));
 }
+function saveProduct(){
+ const name=document.getElementById("name").value.trim();
+ const price=Number(document.getElementById("price").value);
+ const category=document.getElementById("category").value;
+ const image=document.getElementById("image").value.trim();
+ const editId=document.getElementById("editId").value;
 
-function toggleMenu() {
-  document.getElementById("navMenu").classList.toggle("show");
+ if(!name || price<=0 || !image){alert("Fill all product details");return}
+ if(!/^https?:\/\//i.test(image)){alert("Enter a valid image URL");return}
+
+ if(editId){
+  products=products.map(p=>p.id===Number(editId)?{...p,name,price,category,image}:p);
+ }else{
+  products.push({id:Date.now(),name,price,category,image});
+ }
+ save();render();adminRender();clearForm();
+ alert("Product saved!");
 }
-
-function closeMenu() {
-  document.getElementById("navMenu").classList.remove("show");
+function adminRender(){
+ document.getElementById("adminList").innerHTML=products.map(p=>`
+ <div class="admin-row">
+ <span>${safe(p.name)}<br>₹${Number(p.price).toLocaleString("en-IN")}</span>
+ <span>
+ <button onclick="edit(${p.id})">EDIT</button>
+ <button onclick="removeProduct(${p.id})" style="background:#9c332b">DELETE</button>
+ </span>
+ </div>`).join("");
 }
-
-// ADMIN PANEL
-
-function openAdmin() {
-  document.getElementById("adminPanel").style.display = "flex";
+function edit(id){
+ const p=products.find(x=>x.id===id);
+ if(!p)return;
+ document.getElementById("editId").value=p.id;
+ document.getElementById("name").value=p.name;
+ document.getElementById("price").value=p.price;
+ document.getElementById("category").value=p.category;
+ document.getElementById("image").value=p.image;
 }
-
-function closeAdmin() {
-  document.getElementById("adminPanel").style.display = "none";
+function removeProduct(id){
+ if(!confirm("Delete this product?"))return;
+ products=products.filter(p=>p.id!==id);
+ save();render();adminRender();
 }
-
-function loginAdmin() {
-  const password = document.getElementById("adminPassword").value;
-
-  if (password === "1234") {
-    document.getElementById("loginArea").style.display = "none";
-    document.getElementById("adminArea").style.display = "block";
-    renderAdminProducts();
-  } else {
-    alert("Incorrect password!");
-  }
+function clearForm(){
+ ["editId","name","price","image"].forEach(id=>document.getElementById(id).value="");
+ document.getElementById("category").value="Rings";
 }
-
-function logoutAdmin() {
-  document.getElementById("loginArea").style.display = "block";
-  document.getElementById("adminArea").style.display = "none";
-  document.getElementById("adminPassword").value = "";
-  clearForm();
-}
-
-function saveProduct() {
-  const name = document.getElementById("pName").value.trim();
-  const price = Number(document.getElementById("pPrice").value);
-  const category = document.getElementById("pCategory").value;
-  const image = document.getElementById("pImage").value.trim();
-  const editId = document.getElementById("editId").value;
-
-  if (!name || !price || price < 1 || !image) {
-    alert("Please enter product name, valid price and image URL.");
-    return;
-  }
-
-  if (!/^https?:\/\//i.test(image)) {
-    alert("Please enter a valid image URL beginning with https://");
-    return;
-  }
-
-  if (editId) {
-    products = products.map(product =>
-      product.id === Number(editId)
-        ? { ...product, name, price, category, image }
-        : product
-    );
-  } else {
-    products.push({
-      id: Date.now(),
-      name,
-      price,
-      category,
-      image
-    });
-  }
-
-  saveToStorage();
-  renderProducts();
-  renderAdminProducts();
-  clearForm();
-
-  alert("Product saved successfully!");
-}
-
-function renderAdminProducts() {
-  const list = document.getElementById("adminProductList");
-
-  if (products.length === 0) {
-    list.innerHTML = "<p>No products added yet.</p>";
-    return;
-  }
-
-  list.innerHTML = products.map(product => `
-    <div class="admin-product">
-      <span>
-        <strong>${escapeHTML(product.name)}</strong><br>
-        ₹${Number(product.price).toLocaleString("en-IN")}
-      </span>
-
-      <span>
-        <button onclick="editProduct(${Number(product.id)})">EDIT</button>
-        <button onclick="deleteProduct(${Number(product.id)})"
-          style="background:#8b332b;color:white;">DELETE</button>
-      </span>
-    </div>
-  `).join("");
-}
-
-function editProduct(id) {
-  const product = products.find(p => p.id === id);
-  if (!product) return;
-
-  document.getElementById("editId").value = product.id;
-  document.getElementById("pName").value = product.name;
-  document.getElementById("pPrice").value = product.price;
-  document.getElementById("pCategory").value = product.category;
-  document.getElementById("pImage").value = product.image;
-
-  document.getElementById("pName").scrollIntoView({
-    behavior: "smooth",
-    block: "center"
-  });
-}
-
-function deleteProduct(id) {
-  if (!confirm("Are you sure you want to delete this product?")) return;
-
-  products = products.filter(product => product.id !== id);
-  saveToStorage();
-  renderProducts();
-  renderAdminProducts();
-}
-
-function clearForm() {
-  document.getElementById("editId").value = "";
-  document.getElementById("pName").value = "";
-  document.getElementById("pPrice").value = "";
-  document.getElementById("pImage").value = "";
-  document.getElementById("pCategory").value = "Rings";
-}
-
-renderProducts();
+render();
 </script>
-
 </body>
 </html>
