@@ -1,1 +1,1121 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Aura | Fine Jewellery</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+ --gold:#c49a45;
+ --gold-light:#e8ca80;
+ --brown:#24180f;
+ --cream:#f8f3e9;
+ --dark:#21170f;
+ --muted:#817466;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+ font-family:'Poppins',sans-serif;
+ background:var(--cream);
+ color:var(--dark);
+ overflow-x:hidden;
+}
+
+button,input,select{font-family:inherit}
+
+.gold-glow{
+ position:fixed;
+ width:350px;height:350px;
+ border-radius:50%;
+ background:#d4a94c;
+ filter:blur(130px);
+ opacity:.14;
+ pointer-events:none;
+ z-index:-1;
+ animation:glow 9s ease-in-out infinite alternate;
+}
+
+.glow1{top:100px;left:-180px}
+.glow2{right:-180px;top:600px;background:#9b6428}
+
+@keyframes glow{
+ to{transform:translate(80px,70px) scale(1.3)}
+}
+
+/* HEADER */
+
+header{
+ position:sticky;
+ top:0;
+ z-index:100;
+ background:rgba(36,24,15,.97);
+ border-bottom:1px solid #b88b43;
+}
+
+.navbar{
+ max-width:1250px;
+ margin:auto;
+ padding:16px 25px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:20px;
+}
+
+.logo{
+ font-family:'Cormorant Garamond',serif;
+ font-size:31px;
+ font-weight:700;
+ color:#e8ca80;
+ letter-spacing:2px;
+ white-space:nowrap;
+}
+
+.logo span{color:white}
+
+nav{
+ display:flex;
+ gap:28px;
+ align-items:center;
+}
+
+nav a{
+ color:#f7edda;
+ text-decoration:none;
+ font-size:12px;
+ letter-spacing:1px;
+ transition:.3s;
+}
+
+nav a:hover{color:var(--gold-light)}
+
+.admin-btn{
+ border:1px solid var(--gold);
+ background:var(--gold);
+ color:#261a0e;
+ padding:10px 17px;
+ cursor:pointer;
+ font-size:11px;
+ letter-spacing:1px;
+ font-weight:700;
+}
+
+/* HERO */
+
+.hero{
+ min-height:610px;
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ background:linear-gradient(110deg,#25190f,#49301a);
+ overflow:hidden;
+}
+
+.hero-content{
+ padding:100px 30px 90px max(35px,calc((100vw - 1200px)/2));
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:flex-start;
+ position:relative;
+ z-index:2;
+}
+
+.eyebrow{
+ color:var(--gold-light);
+ font-size:11px;
+ letter-spacing:5px;
+ margin-bottom:22px;
+}
+
+.hero h1{
+ color:#fff6e7;
+ font-family:'Cormorant Garamond',serif;
+ font-size:clamp(55px,6vw,83px);
+ line-height:.98;
+ font-weight:500;
+}
+
+.hero h1 span{
+ color:#d6af62;
+ font-style:italic;
+}
+
+.hero p{
+ color:#d6c8b3;
+ font-size:13px;
+ line-height:2;
+ max-width:420px;
+ margin:27px 0 32px;
+}
+
+.gold-btn{
+ display:inline-block;
+ padding:15px 28px;
+ background:linear-gradient(110deg,#c39743,#f0d28b);
+ color:#291c0f;
+ text-decoration:none;
+ font-size:11px;
+ font-weight:700;
+ letter-spacing:2px;
+ transition:.3s;
+ border:none;
+ cursor:pointer;
+}
+
+.gold-btn:hover{
+ transform:translateY(-4px);
+ box-shadow:0 10px 30px #d1a54a55;
+}
+
+.hero-image{
+ min-height:610px;
+ position:relative;
+ overflow:hidden;
+}
+
+.hero-image img{
+ width:100%;
+ height:100%;
+ min-height:610px;
+ object-fit:cover;
+ object-position:center;
+ animation:heroZoom 12s ease-in-out infinite alternate;
+}
+
+@keyframes heroZoom{
+ to{transform:scale(1.08)}
+}
+
+.hero-image:after{
+ content:"";
+ position:absolute;
+ inset:0;
+ background:linear-gradient(90deg,#30201444,transparent 50%);
+ pointer-events:none;
+}
+
+.hero-caption{
+ position:absolute;
+ bottom:35px;
+ right:30px;
+ z-index:2;
+ color:white;
+ text-align:right;
+ font-family:'Cormorant Garamond',serif;
+ font-size:25px;
+}
+
+/* TRUST */
+
+.trust{
+ background:#e9dfcc;
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ padding:25px 6%;
+ text-align:center;
+}
+
+.trust-item{
+ border-right:1px solid #c9b99d;
+}
+
+.trust-item:last-child{border:0}
+
+.trust h3{
+ font-family:'Cormorant Garamond',serif;
+ font-size:21px;
+ color:#60451f;
+}
+
+.trust p{
+ font-size:10px;
+ color:#81715b;
+ margin-top:4px;
+}
+
+/* SECTION */
+
+.section{
+ max-width:1250px;
+ margin:auto;
+ padding:85px 25px;
+}
+
+.heading{text-align:center;margin-bottom:42px}
+
+.heading small{
+ color:#a17a35;
+ font-size:10px;
+ letter-spacing:4px;
+ font-weight:700;
+}
+
+.heading h2{
+ font-family:'Cormorant Garamond',serif;
+ font-size:48px;
+ font-weight:500;
+ margin:8px 0;
+ color:#362519;
+}
+
+.heading p{
+ font-size:12px;
+ color:#867a69;
+}
+
+/* COLLECTIONS */
+
+.collections{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:18px;
+}
+
+.collection{
+ position:relative;
+ height:290px;
+ overflow:hidden;
+ background:#d7c6a6;
+ cursor:pointer;
+}
+
+.collection img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ transition:.6s;
+}
+
+.collection:hover img{transform:scale(1.1)}
+
+.collection:after{
+ content:"";
+ position:absolute;
+ inset:0;
+ background:linear-gradient(transparent 35%,#1c100dbb);
+}
+
+.collection-title{
+ position:absolute;
+ bottom:23px;
+ left:15px;
+ z-index:2;
+ color:white;
+}
+
+.collection-title h3{
+ font-family:'Cormorant Garamond',serif;
+ font-size:27px;
+}
+
+.collection-title p{
+ font-size:10px;
+ letter-spacing:2px;
+ color:#eed49e;
+}
+
+/* PRODUCTS */
+
+.products-section{
+ background:#eee6d8;
+}
+
+.products-section .section{padding-top:80px}
+
+.controls{
+ display:flex;
+ justify-content:space-between;
+ gap:15px;
+ flex-wrap:wrap;
+ margin-bottom:30px;
+}
+
+.search{
+ flex:1;
+ min-width:220px;
+ padding:14px 17px;
+ border:1px solid #d8c7a8;
+ background:#fffaf1;
+ outline:none;
+ font-size:12px;
+}
+
+.search:focus{border-color:#a77c34}
+
+.filters{
+ display:flex;
+ gap:8px;
+ flex-wrap:wrap;
+}
+
+.filter{
+ background:transparent;
+ border:1px solid #bda77e;
+ padding:10px 16px;
+ color:#59462c;
+ cursor:pointer;
+ font-size:10px;
+ transition:.3s;
+}
+
+.filter.active,.filter:hover{
+ background:#4a321b;
+ color:#f4d58e;
+ border-color:#4a321b;
+}
+
+.product-grid{
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:22px;
+}
+
+.product-card{
+ background:#fffaf2;
+ border:1px solid #e5d8c3;
+ transition:.35s;
+ animation:cardIn .6s ease both;
+}
+
+@keyframes cardIn{
+ from{opacity:0;transform:translateY(20px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+.product-card:hover{
+ transform:translateY(-8px);
+ box-shadow:0 15px 30px #5c45231c;
+}
+
+.product-image{
+ height:235px;
+ padding:12px;
+ background:#e9dfcd;
+ overflow:hidden;
+ position:relative;
+}
+
+.product-image img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ transition:.5s;
+}
+
+.product-card:hover .product-image img{
+ transform:scale(1.08);
+}
+
+.product-info{padding:17px}
+
+.product-brand{
+ font-size:9px;
+ letter-spacing:2px;
+ color:#a07b3e;
+ font-weight:700;
+}
+
+.product-info h3{
+ font-family:'Cormorant Garamond',serif;
+ font-size:24px;
+ margin:6px 0;
+}
+
+.product-info p{
+ font-size:10px;
+ color:#897b68;
+ min-height:32px;
+}
+
+.product-price{
+ font-size:18px;
+ font-weight:600;
+ color:#5c3b16;
+ margin:12px 0;
+}
+
+.order-btn{
+ display:block;
+ width:100%;
+ padding:12px;
+ background:#362416;
+ color:#f1d28d;
+ text-decoration:none;
+ text-align:center;
+ font-size:10px;
+ letter-spacing:1px;
+ border:1px solid #b18a4a;
+ transition:.3s;
+}
+
+.order-btn:hover{
+ background:#b28b47;
+ color:white;
+}
+
+.empty{
+ grid-column:1/-1;
+ text-align:center;
+ padding:50px;
+ color:#86745b;
+}
+
+/* BANNER */
+
+.banner{
+ margin:75px auto;
+ max-width:1200px;
+ min-height:310px;
+ background:
+ linear-gradient(#28190e99,#28190ecc),
+ url('https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=1500');
+ background-size:cover;
+ background-position:center;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ color:white;
+ padding:35px;
+}
+
+.banner small{
+ color:#e4c17c;
+ letter-spacing:4px;
+ font-size:10px;
+}
+
+.banner h2{
+ font-family:'Cormorant Garamond',serif;
+ font-size:50px;
+ margin:12px 0;
+}
+
+.banner p{
+ font-size:12px;
+ color:#eadfce;
+ margin-bottom:23px;
+}
+
+/* ABOUT */
+
+.about{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:50px;
+ align-items:center;
+}
+
+.about img{
+ width:100%;
+ height:380px;
+ object-fit:cover;
+}
+
+.about h2{
+ font-family:'Cormorant Garamond',serif;
+ font-size:46px;
+ font-weight:500;
+}
+
+.about p{
+ color:#817466;
+ font-size:12px;
+ line-height:2.2;
+ margin:20px 0;
+}
+
+/* FOOTER */
+
+footer{
+ background:#24180f;
+ color:#eee0c5;
+ padding:55px 20px 25px;
+ text-align:center;
+ border-top:2px solid #ad8744;
+}
+
+footer h2{
+ font-family:'Cormorant Garamond',serif;
+ font-size:35px;
+ color:#e2c17d;
+ letter-spacing:3px;
+}
+
+footer p{
+ color:#c2b29b;
+ font-size:11px;
+ margin:10px 0;
+}
+
+footer .copy{
+ margin-top:30px;
+ border-top:1px solid #55432d;
+ padding-top:20px;
+}
+
+/* ADMIN */
+
+.modal{
+ position:fixed;
+ inset:0;
+ background:#160e09c9;
+ z-index:500;
+ display:none;
+ justify-content:center;
+ align-items:center;
+ padding:15px;
+ backdrop-filter:blur(7px);
+}
+
+.modal.show{display:flex}
+
+.admin-panel{
+ width:100%;
+ max-width:520px;
+ max-height:90vh;
+ overflow:auto;
+ background:#fffaf2;
+ padding:25px;
+ border:2px solid #bd974e;
+}
+
+.admin-top{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ margin-bottom:20px;
+}
+
+.admin-top h2{
+ font-family:'Cormorant Garamond',serif;
+ font-size:30px;
+}
+
+.close{
+ background:#eadfc9;
+ border:0;
+ padding:8px 13px;
+ cursor:pointer;
+}
+
+.admin-panel label{
+ display:block;
+ font-size:11px;
+ font-weight:600;
+ margin-top:10px;
+}
+
+.admin-panel input,.admin-panel select{
+ width:100%;
+ padding:12px;
+ border:1px solid #d9c8a7;
+ background:white;
+ outline:none;
+ margin-top:5px;
+ font-size:12px;
+}
+
+.save-btn{
+ margin-top:15px;
+ width:100%;
+ padding:13px;
+ border:0;
+ background:#392616;
+ color:#f0d28c;
+ cursor:pointer;
+ font-weight:700;
+}
+
+.admin-list{margin-top:25px}
+
+.admin-item{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:10px;
+ padding:12px 0;
+ border-bottom:1px solid #e4d8c5;
+ font-size:11px;
+}
+
+.admin-item button{
+ border:0;
+ padding:7px 10px;
+ margin-left:3px;
+ cursor:pointer;
+}
+
+.edit{background:#e9ddc6;color:#59401e}
+.delete{background:#f7dede;color:#a32828}
+
+@media(max-width:900px){
+ .product-grid{grid-template-columns:repeat(2,1fr)}
+ .collections{grid-template-columns:repeat(2,1fr)}
+ .hero-content{padding-left:30px}
+}
+
+@media(max-width:650px){
+ .navbar{padding:13px 12px}
+ .logo{font-size:23px}
+ nav{gap:10px}
+ nav a{display:none}
+ .admin-btn{font-size:9px;padding:9px}
+ .hero{grid-template-columns:1fr}
+ .hero-content{padding:70px 23px 45px}
+ .hero h1{font-size:65px}
+ .hero-image,.hero-image img{min-height:350px;height:350px}
+ .trust{padding:20px 5px}
+ .trust h3{font-size:16px}
+ .trust p{font-size:8px}
+ .section{padding:60px 15px}
+ .heading h2{font-size:38px}
+ .collections{gap:10px}
+ .collection{height:210px}
+ .collection-title h3{font-size:22px}
+ .products-section .section{padding:55px 13px}
+ .product-grid{gap:10px}
+ .product-image{height:155px;padding:7px}
+ .product-info{padding:11px}
+ .product-info h3{font-size:20px}
+ .product-price{font-size:15px}
+ .banner{margin:45px 12px;min-height:260px}
+ .banner h2{font-size:39px}
+ .about{grid-template-columns:1fr;gap:25px}
+ .about img{height:280px}
+ .about h2{font-size:39px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="gold-glow glow1"></div>
+<div class="gold-glow glow2"></div>
+
+<header>
+ <div class="navbar">
+  <div class="logo">GOLDEN <span>AURA</span></div>
+  <nav>
+   <a href="#home">HOME</a>
+   <a href="#collections">COLLECTIONS</a>
+   <a href="#products">JEWELLERY</a>
+   <a href="#about">ABOUT</a>
+   <button class="admin-btn" onclick="openAdmin()">ADMIN ⚙</button>
+  </nav>
+ </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+ <div class="hero-content">
+  <div class="eyebrow">TIMELESS BEAUTY • ETERNAL ELEGANCE</div>
+  <h1>Elegance<br>That <span>Shines.</span></h1>
+  <p>
+   Discover jewellery that celebrates every moment.
+   Explore beautiful designs, timeless collections
+   and extraordinary craftsmanship.
+  </p>
+  <a href="#products" class="gold-btn">EXPLORE COLLECTION →</a>
+ </div>
+
+ <div class="hero-image">
+  <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=1200"
+       alt="Luxury jewellery collection">
+  <div class="hero-caption">Beauty in Every Detail.</div>
+ </div>
+</section>
+
+<!-- TRUST -->
+
+<section class="trust">
+ <div class="trust-item">
+  <h3>✧ Timeless Designs</h3>
+  <p>Beautiful jewellery collections</p>
+ </div>
+ <div class="trust-item">
+  <h3>✧ Elegant Craftsmanship</h3>
+  <p>Details that make a difference</p>
+ </div>
+ <div class="trust-item">
+  <h3>✧ Personal Service</h3>
+  <p>Easy WhatsApp enquiries</p>
+ </div>
+</section>
+
+<!-- COLLECTIONS -->
+
+<section class="section" id="collections">
+ <div class="heading">
+  <small>DISCOVER YOUR STYLE</small>
+  <h2>Our Collections</h2>
+  <p>Find the perfect jewellery for every occasion.</p>
+ </div>
+
+ <div class="collections">
+
+  <div class="collection" onclick="chooseCollection('Necklace')">
+   <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=700" alt="Necklace">
+   <div class="collection-title">
+    <h3>Necklaces</h3>
+    <p>GRACEFUL BEAUTY</p>
+   </div>
+  </div>
+
+  <div class="collection" onclick="chooseCollection('Earrings')">
+   <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=700" alt="Earrings">
+   <div class="collection-title">
+    <h3>Earrings</h3>
+    <p>EVERYDAY ELEGANCE</p>
+   </div>
+  </div>
+
+  <div class="collection" onclick="chooseCollection('Rings')">
+   <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=700" alt="Rings">
+   <div class="collection-title">
+    <h3>Rings</h3>
+    <p>FOREVER MOMENTS</p>
+   </div>
+  </div>
+
+  <div class="collection" onclick="chooseCollection('Bangles')">
+   <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700" alt="Bangles">
+   <div class="collection-title">
+    <h3>Bangles</h3>
+    <p>TRADITIONAL CHARM</p>
+   </div>
+  </div>
+
+ </div>
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products-section" id="products">
+ <div class="section">
+
+  <div class="heading">
+   <small>HANDPICKED FOR YOU</small>
+   <h2>Featured Jewellery</h2>
+   <p>Beautiful pieces for your special moments.</p>
+  </div>
+
+  <div class="controls">
+   <input id="search" class="search"
+    placeholder="Search jewellery..." oninput="renderProducts()">
+
+   <div class="filters">
+    <button class="filter active" onclick="setCategory('All',this)">All</button>
+    <button class="filter" onclick="setCategory('Necklace',this)">Necklaces</button>
+    <button class="filter" onclick="setCategory('Earrings',this)">Earrings</button>
+    <button class="filter" onclick="setCategory('Rings',this)">Rings</button>
+    <button class="filter" onclick="setCategory('Bangles',this)">Bangles</button>
+    <button class="filter" onclick="setCategory('Bridal',this)">Bridal</button>
+   </div>
+  </div>
+
+  <div class="product-grid" id="productGrid"></div>
+
+ </div>
+</section>
+
+<!-- BANNER -->
+
+<section class="banner">
+ <div>
+  <small>CELEBRATE YOUR SPECIAL MOMENTS</small>
+  <h2>Made to Shine Forever</h2>
+  <p>Discover a beautiful collection for your unforgettable moments.</p>
+  <a href="#products" class="gold-btn">SHOP COLLECTION</a>
+ </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+ <div class="about">
+  <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=900" alt="Elegant jewellery">
+
+  <div>
+   <div class="eyebrow" style="color:#a17a35">THE GOLDEN AURA EXPERIENCE</div>
+   <h2>Where Beauty Meets Elegance</h2>
+   <p>
+    Jewellery is more than an accessory. It is a memory,
+    a celebration and a reflection of your unique style.
+    Explore our collection and find something special
+    for every occasion.
+   </p>
+   <a href="#products" class="gold-btn">EXPLORE MORE</a>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <h2>GOLDEN AURA</h2>
+ <p>Elegance that shines. Beauty that lasts.</p>
+ <p>For product enquiries and orders, contact us on WhatsApp.</p>
+ <p class="copy">© 2026 Golden Aura Jewellery. All Rights Reserved.</p>
+</footer>
+
+<!-- ADMIN MODAL -->
+
+<div class="modal" id="adminModal">
+ <div class="admin-panel">
+
+  <div class="admin-top">
+   <h2>✧ Admin Dashboard</h2>
+   <button class="close" onclick="closeAdmin()">✕</button>
+  </div>
+
+  <form id="productForm">
+   <input type="hidden" id="editId">
+
+   <label>Product Name</label>
+   <input id="pName" placeholder="Gold Necklace" required>
+
+   <label>Category</label>
+   <select id="pCategory">
+    <option value="Necklace">Necklace</option>
+    <option value="Earrings">Earrings</option>
+    <option value="Rings">Rings</option>
+    <option value="Bangles">Bangles</option>
+    <option value="Bridal">Bridal</option>
+   </select>
+
+   <label>Price (₹)</label>
+   <input id="pPrice" type="number" min="1" placeholder="25000" required>
+
+   <label>Image URL</label>
+   <input id="pImage" type="url" placeholder="https://image-url.com/photo.jpg" required>
+
+   <label>Description</label>
+   <input id="pDescription" placeholder="Beautiful traditional design">
+
+   <button type="submit" class="save-btn">SAVE PRODUCT</button>
+  </form>
+
+  <div class="admin-list">
+   <h3>Manage Products</h3>
+   <div id="adminList"></div>
+  </div>
+
+ </div>
+</div>
+
+<script>
+
+// CHANGE YOUR WHATSAPP NUMBER HERE
+const WHATSAPP_NUMBER = "919999999999";
+
+// DEMO PRODUCTS
+
+const defaultProducts = [
+ {
+  id:1,name:"Royal Gold Necklace",category:"Necklace",
+  price:45000,description:"Elegant traditional necklace",
+  image:"https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=700"
+ },
+ {
+  id:2,name:"Golden Drop Earrings",category:"Earrings",
+  price:8500,description:"Beautiful statement earrings",
+  image:"https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=700"
+ },
+ {
+  id:3,name:"Classic Diamond Ring",category:"Rings",
+  price:18000,description:"Elegant ring for special moments",
+  image:"https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=700"
+ },
+ {
+  id:4,name:"Traditional Gold Bangles",category:"Bangles",
+  price:32000,description:"Beautiful traditional style",
+  image:"https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700"
+ },
+ {
+  id:5,name:"Bridal Jewellery Set",category:"Bridal",
+  price:85000,description:"Grand bridal collection",
+  image:"https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=700"
+ },
+ {
+  id:6,name:"Pearl Necklace",category:"Necklace",
+  price:12000,description:"Elegant pearl inspired design",
+  image:"https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=700"
+ },
+ {
+  id:7,name:"Luxury Ring",category:"Rings",
+  price:15500,description:"Stylish everyday jewellery",
+  image:"https://images.unsplash.com/photo-1603561596112-db1d6f7a2c76?w=700"
+ },
+ {
+  id:8,name:"Designer Earrings",category:"Earrings",
+  price:6500,description:"Modern and graceful design",
+  image:"https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=700"
+ }
+];
+
+let products = JSON.parse(localStorage.getItem("goldenAuraProducts")) || defaultProducts;
+let activeCategory = "All";
+
+function saveProducts(){
+ localStorage.setItem("goldenAuraProducts",JSON.stringify(products));
+}
+
+function money(price){
+ return "₹"+Number(price).toLocaleString("en-IN");
+}
+
+function escapeHTML(value){
+ return String(value ?? "").replace(/[&<>"']/g,c=>({
+  "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+ }[c]));
+}
+
+function renderProducts(){
+ const grid=document.getElementById("productGrid");
+ const search=document.getElementById("search").value.toLowerCase();
+
+ const filtered=products.filter(p=>{
+  const categoryMatch=activeCategory==="All" || p.category===activeCategory;
+  const searchMatch=p.name.toLowerCase().includes(search) ||
+                    p.category.toLowerCase().includes(search);
+  return categoryMatch && searchMatch;
+ });
+
+ if(!filtered.length){
+  grid.innerHTML='<div class="empty">No jewellery found. Try another search.</div>';
+  return;
+ }
+
+ grid.innerHTML=filtered.map(p=>`
+  <div class="product-card">
+   <div class="product-image">
+    <img src="${escapeHTML(p.image)}"
+      alt="${escapeHTML(p.name)}"
+      loading="lazy"
+      onerror="this.src='https://placehold.co/400x400/e9dfcd/755528?text=Jewellery'">
+   </div>
+   <div class="product-info">
+    <span class="product-brand">${escapeHTML(p.category)} COLLECTION</span>
+    <h3>${escapeHTML(p.name)}</h3>
+    <p>${escapeHTML(p.description || "")}</p>
+    <div class="product-price">${money(p.price)}</div>
+    <a class="order-btn" href="${whatsappLink(p)}"
+       target="_blank" rel="noopener">✧ ENQUIRE ON WHATSAPP</a>
+   </div>
+  </div>
+ `).join("");
+}
+
+function whatsappLink(p){
+ const message=`Hello! I am interested in ${p.name}. Price: ${money(p.price)}. Please share more details.`;
+ return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+}
+
+function setCategory(category,button){
+ activeCategory=category;
+ document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));
+ button.classList.add("active");
+ renderProducts();
+ document.getElementById("products").scrollIntoView({behavior:"smooth"});
+}
+
+function chooseCollection(category){
+ const button=[...document.querySelectorAll(".filter")]
+  .find(b=>b.textContent.trim().toLowerCase()===category.toLowerCase());
+ if(button) setCategory(category,button);
+}
+
+function openAdmin(){
+ document.getElementById("adminModal").classList.add("show");
+ renderAdmin();
+}
+
+function closeAdmin(){
+ document.getElementById("adminModal").classList.remove("show");
+}
+
+function renderAdmin(){
+ document.getElementById("adminList").innerHTML=products.map(p=>`
+  <div class="admin-item">
+   <span>${escapeHTML(p.name)} – ${money(p.price)}</span>
+   <div>
+    <button class="edit" onclick="editProduct(${p.id})">Edit</button>
+    <button class="delete" onclick="deleteProduct(${p.id})">Delete</button>
+   </div>
+  </div>
+ `).join("");
+}
+
+document.getElementById("productForm").addEventListener("submit",function(e){
+ e.preventDefault();
+
+ const editId=document.getElementById("editId").value;
+
+ const product={
+  id:editId?Number(editId):Date.now(),
+  name:document.getElementById("pName").value.trim(),
+  category:document.getElementById("pCategory").value,
+  price:Number(document.getElementById("pPrice").value),
+  image:document.getElementById("pImage").value.trim(),
+  description:document.getElementById("pDescription").value.trim()
+ };
+
+ if(!product.name || !product.image || !Number.isFinite(product.price) || product.price<=0){
+  alert("Please enter valid product details");
+  return;
+ }
+
+ if(editId){
+  products=products.map(p=>p.id===Number(editId)?product:p);
+ }else{
+  products.push(product);
+ }
+
+ saveProducts();
+ renderProducts();
+ renderAdmin();
+ this.reset();
+ document.getElementById("editId").value="";
+ alert("Product saved successfully!");
+});
+
+function editProduct(id){
+ const p=products.find(x=>x.id===id);
+ if(!p)return;
+
+ document.getElementById("editId").value=p.id;
+ document.getElementById("pName").value=p.name;
+ document.getElementById("pCategory").value=p.category;
+ document.getElementById("pPrice").value=p.price;
+ document.getElementById("pImage").value=p.image;
+ document.getElementById("pDescription").value=p.description;
+ document.getElementById("pName").scrollIntoView({behavior:"smooth"});
+}
+
+function deleteProduct(id){
+ if(!confirm("Delete this jewellery product?"))return;
+ products=products.filter(p=>p.id!==id);
+ saveProducts();
+ renderProducts();
+ renderAdmin();
+}
+
+document.getElementById("adminModal").addEventListener("click",function(e){
+ if(e.target===this)closeAdmin();
+});
+
+renderProducts();
+
+</script>
+
+</body>
+</html>
